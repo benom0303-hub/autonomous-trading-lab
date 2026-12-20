@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.db
+logs/
+cache/
+.venv/
+venv/
+data/raw/
